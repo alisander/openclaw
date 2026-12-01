@@ -276,7 +276,7 @@ const AVAILABLE_MODELS = [
   { id: "gpt-4o-mini", provider: "openai", name: "GPT-4o Mini", tier: "free" },
   { id: "gpt-4.1", provider: "openai", name: "GPT-4.1", tier: "pro" },
   { id: "gemini-2.5-pro", provider: "google", name: "Gemini 2.5 Pro", tier: "starter" },
-  { id: "gemini-2.5-flash", provider: "google", name: "Gemini 2.5 Flash", tier: "free" },
+  { id: "gemini-3.6-flash", provider: "google", name: "Gemini 3.6 Flash", tier: "free" },
   { id: "deepseek-r1", provider: "deepseek", name: "DeepSeek R1", tier: "starter" },
   { id: "llama-4-maverick", provider: "meta", name: "Llama 4 Maverick", tier: "free" },
 ];
